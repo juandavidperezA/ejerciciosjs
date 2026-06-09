@@ -1,0 +1,34 @@
+body {
+  font-family: Arial, sans-serif;
+  background-color: #f4f4f4;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+}
+
+.conteiner {
+  background: white;
+  padding: 150px 200px;
+  border-radius: 12px;
+  box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+  text-align: center;
+}
+
+h2{
+    font-size: 30px;
+}
+.numero{
+    font-size: 40px;
+}
+
+.volver{
+    border-radius: 10px;
+    text-align: center; 
+    color: green;
+    font-size: 20px;
+}
+.volver a{
+    text-decoration: none;
+    color: green ;
+}

@@ -1,0 +1,82 @@
+body {
+  font-family: Arial, sans-serif;
+  background-color: #f4f4f4;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.contenedor {
+  background: white;
+  border-radius: 12px;
+  box-shadow: 100px 100px 100px rgba(0, 0, 0, 0.1);
+  text-align: center;
+  margin: 90px;
+  padding: 100px;
+}
+
+.volver{
+    border-radius: 10px;
+    text-align: center;
+    background-color: yellow;
+    color: green;
+    margin: 10px;
+    font-size: 20px;
+    box-shadow: 0 0 15px black;
+}
+
+.volver:hover{
+    background-color: rgb(199, 199, 102);
+}
+.volver a{
+    text-decoration: none;
+    color: green ;
+}
+
+.activo {
+  color: green;
+}
+
+.terminado {
+  color: red;
+  font-size: 2rem;
+  font-weight: bold;
+}
+
+.empezado{
+    color: greenyellow;
+    font-size: 2rem;
+    font-weight: bold;
+}
+
+.error{
+    color: rgb(146, 2, 2);
+    font-size: 2rem;
+    font-weight: bold;
+}
+
+#segundosInput{
+    border-radius: 10px;
+    padding: 5px;
+    text-align: center;
+    margin: 5px;
+    box-shadow: 0 0 15px black;
+}
+
+#segundoInput:hover{
+    background-color: rgb(199, 199, 102);
+}
+
+#btnIniciar{
+    border-radius: 10px;
+    text-align: center;
+box-shadow: 0 0 15px black;
+    background-color: yellow;
+    color: green;
+    margin: 10px;
+    font-size: 20px;
+}
+
+#btnIniciar:hover{
+    background-color: rgb(199, 199, 102);
+}

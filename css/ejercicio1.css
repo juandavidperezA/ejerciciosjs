@@ -1,0 +1,41 @@
+body {
+  font-family: Arial, sans-serif;
+  background-color: #f4f4f4;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+}
+
+.conteiner {
+  background: white;
+  padding: 20px 30px;
+  border-radius: 12px;
+  box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+  text-align: center;
+}
+
+#boton{
+    border-radius: 10px;
+    text-align: center;
+    padding: 7px;
+    background-color: yellow;
+    color: green;
+    margin: 0 30px;
+    font-size: 20px;
+}
+
+.volver{
+    border-radius: 10px;
+    text-align: center;
+    padding: 7px;
+    background-color: yellow;
+    color: green;
+    margin: 0 30px;
+    font-size: 20px;
+}
+
+.volver a{
+    text-decoration: none;
+    color: green ;
+}

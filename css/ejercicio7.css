@@ -1,0 +1,44 @@
+
+body {
+  font-family: Arial, sans-serif;
+  background-color: #f4f4f4;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background-color: white;
+  color: black;
+}
+
+.contenedor {
+  background: white;
+  border-radius: 12px;
+  box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+  text-align: center;
+  margin: 90px;
+}
+
+.oscuro{
+    background-color: black;
+    color: grey;
+}
+
+.oscuro .contenedor{
+    background-color: #222;
+    color: white;
+}
+
+.volver{
+    border-radius: 10px;
+    text-align: center;
+    padding: 7px;
+    background-color: yellow;
+    color: green;
+    margin: 0 30px;
+    font-size: 20px;
+    margin: 20px auto;
+    display: block;
+}
+.volver a{
+    text-decoration: none;
+    color: green ;
+}

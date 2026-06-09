@@ -1,0 +1,113 @@
+body {
+  font-family: Arial, sans-serif;
+  background-color: #f4f4f4;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.contenedor{
+    margin: 50px;
+    border: 2px solid black;
+    border-radius: 20px;
+    perspective: 600px;
+}
+
+.titulo{
+    text-align: center;
+    padding: 15px;
+    font-size: 40px;
+}
+
+.card img{
+    display: flex;
+    height: 400px;
+    width: 300px;
+    border-radius: 15px;
+    border: 3px solid gold;
+    box-shadow: 0 0 30px gold;
+    display: block;
+    margin: 0 auto;
+    transition:transform 0.5s;
+}
+.card img:hover{
+    transform: scale(1.05);
+}
+
+.card{
+    border: 2px solid black;
+    margin: 40px;
+    border-radius: 20px;
+    padding: 30px;
+    display: flex;
+    justify-content: center;
+    flex-direction: column;
+    transition:transform 1s;
+    background: rgb(54, 53, 53);;
+}
+
+.card:hover{
+    transform:scale3d(0.9,1.1,5)
+}
+
+.card h3{
+    text-align: center;
+    font-size: 27px;
+    color: white;
+}
+
+.galeria{
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+}
+
+.elegido{
+    border: 2px solid black;
+    border-radius: 20px;
+    padding: 60px 0;
+    display: flex;
+    justify-content: center;
+    flex-direction: column;
+    transition:transform 1s;
+    background: rgb(54, 53, 53);
+    width: 900px;
+    margin: 40px auto;
+}
+
+.elegido img{
+    display: flex;
+    height: 500px;
+    width: 700px;
+    border-radius: 15px;
+    border: 3px solid gold;
+    box-shadow: 0 0 50px gold;
+    display: block;
+    margin: 0 auto;
+}
+
+.elegido h2{
+    text-align: center;
+    color: white;
+    font-size: 50px;
+    margin:12px auto;
+}
+
+h3{
+    text-align: center;
+    font-size: 60px;
+}
+.volver{
+    border-radius: 10px;
+    text-align: center;
+    padding: 7px;
+    background-color: yellow;
+    color: green;
+    margin: 0 30px;
+    font-size: 20px;
+    margin: 20px auto;
+    display: block;
+}
+.volver a{
+    text-decoration: none;
+    color: green ;
+}
